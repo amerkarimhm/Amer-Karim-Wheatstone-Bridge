@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-wheatstone-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wheatstone bridge by Amer Karim: the metre bridge reading, the swapped-reading correction, the potentiometer comparison of emfs, and the internal resistance from the fall in balance length",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
